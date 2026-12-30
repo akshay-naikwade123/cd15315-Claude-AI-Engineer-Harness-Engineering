@@ -1,0 +1,7 @@
+Warm-tier database: data/warm.sqlite
+Cutoff: 2026-04-01T00:00:00Z
+Query: SELECT * FROM defects WHERE ts > ? ORDER BY ts DESC LIMIT ?
+Limit: 50
+Warm-tier total: 40
+Selected after cutoff: 17
+Query plan: [(5, 0, 204, 'SEARCH defects USING INDEX idx_defects_ts (ts>?)')]
